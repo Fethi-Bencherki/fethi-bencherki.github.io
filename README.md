@@ -1,4 +1,4 @@
-# Fethi Bencherki — academic website (Jiajia Jia Jemdoc-style)
+# Fethi Bencherki — academic website
 
 This is a **complete static website** in one folder, ready for GitHub Pages.
 It is inspired by the page layout of https://jiajia-jia.github.io/index.html:
