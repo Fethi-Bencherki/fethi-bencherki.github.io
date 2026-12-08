@@ -1,11 +1,5 @@
 # Fethi Bencherki — academic website
 
-This is a **complete static website** in one folder, ready for GitHub Pages.
-It is inspired by the page layout of https://jiajia-jia.github.io/index.html:
-white bordered left menu, Palatino serif typography, blue section titles, dark-red
-content links, a 210×280 profile photo next to contact details, and pale-yellow
-info blocks for News, Publications, Courses, Talks and Awards.
-
 ## Contents
 
 - `index.html` — homepage (profile, research interests and news)
