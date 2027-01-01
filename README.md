@@ -1,54 +1,29 @@
-# Fethi Bencherki — academic website
+# Fethi Bencherki — Academic Website
 
-## Contents
+This version keeps the **Jiajia Jia-style Jemdoc** layout.
 
-- `index.html` — homepage (profile, research interests and news)
-- `bio.html` — biography, education, experience and skills
-- `publications.html` — 7 journal papers, 5 conference papers, 3 preprints,
-  2 extended abstracts, 5 posters and 2 theses (numbered reference lists)
-- `courses.html` — courses taught
-- `PP.html` — 8 talks/slides and 5 posters
-- `awards.html` — 7 awards and grants, 3 academic honors
-- `research.html` — research areas and academic visits
-- `teaching.html` — teaching and professional service
-- `jlinks.html` — academic and journal links
-- `CV.html` — PDF CV link
-- `documents/Fethi_Bencherki_CV.pdf` — full original CV
-- `jemdoc.css` — local, standalone website styling
-- `images/profile-placeholder.svg` — offline fallback portrait
-- `images/favicon.svg` — website icon
-- `presentations.html` — redirects existing links to `PP.html`
-- `.nojekyll` — GitHub Pages will serve as static HTML without Jekyll
+## Updates (1 January 2027)
 
-## How to publish
+- Homepage profile and four research interests updated from `CV(10).pdf`.
+- Homepage supervisor line completely removed.
+- News dates use full month names (November, August, July, June, etc.), without the abbreviation dots.
+- Both PDF links on the homepage point to `Fethi_Bencherki_CV.pdf` in the root.
+- The newly supplied 4-page CV PDF is present both at the root and in `documents/` for compatibility with any other pages.
 
-1. Extract the ZIP, then **upload the contents** (not the ZIP and not an outer
-   folder) into your GitHub repository's `main` branch.
-2. Verify that `index.html` and `jemdoc.css` are directly in the repository root.
-3. GitHub: **Settings -> Pages -> Build and deployment -> Deploy from a branch**,
-   branch `main`, folder `/(root)`; save.
-4. Open https://fethi-bencherki.github.io/ after publication finishes.
+## Publication, awards, talks and teaching sections
 
-Note: your current GitHub user login is `Fethi-Bencherki`. To get the root URL
-`https://fethibencherki.github.io/` (no hyphen), GitHub requires changing that
-account's username and renaming the repository to `fethibencherki.github.io`.
+The existing content pages have been kept with the same layout and information. This ZIP includes `index.html`, `jemdoc.css`, `publications.html`, `awards.html`, `PP.html`, `bio.html`, `courses.html`, `research.html`, `teaching.html` and the other original pages.
 
-## Photo and external documents
+## Photograph
 
-The portrait image is loaded from the Lund University research portal while
-online. A local placeholder appears if the external portrait cannot load.
-No photograph of another person has been substituted for the researcher.
+The site expects `Fethi.jpg`, which is **already in your live GitHub repository's root**. Keep it there when uploading the ZIP. GitHub image URL fallback is also set to the current photo in that repository; a local placeholder SVG is included as a last resort. The exact JPEG photo is not bundled in this ZIP because a direct binary export from GitHub was unavailable. For a fully offline copy, manually download `Fethi.jpg` from your GitHub repository and place it next to `index.html`.
 
-The original slide and poster PDFs were not accessible for inclusion in this
-archive. Existing Google Drive links are retained exactly in `PP.html` and
-`publications.html`. They require an internet connection and share permissions.
-The CV PDF itself is embedded locally and works offline.
+## Deploy (replace, do not delete the repository)
 
-## Source and adaptation
+1. Extract this ZIP; it contains the files directly at the archive's top level.
+2. In https://github.com/Fethi-Bencherki/fethi-bencherki.github.io choose **Add file > Upload files**.
+3. Upload the extracted files and folders to the `main` branch, committing changes. **Do not remove your existing `Fethi.jpg`.**
+4. Check **Settings > Pages > Deploy from branch > main > /(root)**.
+5. Verify the homepage and CV links after deployment.
 
-The design follows the publicly viewable layout of Jiajia Jia's academic Jemdoc
-website (https://github.com/Jiajia-Jia/Jiajia-Jia.github.io). The HTML and CSS
-in this package were written for Fethi Bencherki rather than copying the other
-researcher's biography, publications, images, or PDF files.
-
-No framework, npm, Jekyll build, or server-side code is needed.
+Do **not** upload the ZIP as-is to GitHub; extract it first.
