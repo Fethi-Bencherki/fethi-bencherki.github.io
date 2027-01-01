@@ -1,7 +1,7 @@
 /* Jemdoc-style academic webpage, adapted for Fethi Bencherki.
    Layout and visual reference: https://jiajia-jia.github.io/index.html
    Responsive behavior and page implementation developed specifically for this site. */
-:root { --heading:#142D4E; --link:#840602; --nav:#142D4E; --rule:#aaaaaa; --ink:#242424; }
+:root { --heading:#0969DA; --link:#840602; --nav:#0969DA; --rule:#aaaaaa; --ink:#242424; }
 * { box-sizing:border-box; }
 body { background:#fff; color:var(--ink); font-family:"Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif; font-size:16px; line-height:1.33; padding-bottom:8px; margin:0; }
 #tlayout { border:none; border-collapse:separate; border-spacing:2px; width:100%; max-width:1370px; background:white; }
@@ -40,7 +40,7 @@ img { border:none; } table.imgtable,table.imgtable td { border:none; text-align:
 #footer a { color:#87a7b7; }
 #footer-text { padding-bottom:8px; }
 .small-note { color:#58606b; font-size:.94em; }
-.skip-link { position:absolute; top:-9999px; left:10px; background:#fff; padding:8px 12px; border:2px solid #142D4E; z-index:20; }
+.skip-link { position:absolute; top:-9999px; left:10px; background:#fff; padding:8px 12px; border:2px solid #0969DA; z-index:20; }
 .skip-link:focus { top:10px; }
 @media (min-width:1050px) { #layout-content { padding-right:2.5em; } }
 @media (max-width:740px) {
