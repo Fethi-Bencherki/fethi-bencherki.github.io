@@ -1,18 +1,22 @@
 # Fethi Bencherki — Academic Website
 
-This version keeps the **Jiajia Jia-style Jemdoc** layout.
+This version keeps the **Jiajia Jia-style Jemdoc** layout, with navy-blue headings and navigation (`#142D4E`).
 
 ## Updates (1 January 2027)
 
 - Homepage profile and four research interests updated from `CV(10).pdf`.
 - Homepage supervisor line completely removed.
-- News dates use full month names (November, August, July, June, etc.), without the abbreviation dots.
+- News dates use abbreviated month names with periods (Nov., Aug., Jul., Jun., etc.).
 - Both PDF links on the homepage point to `Fethi_Bencherki_CV.pdf` in the root.
 - The newly supplied 4-page CV PDF is present both at the root and in `documents/` for compatibility with any other pages.
 
 ## Publication, awards, talks and teaching sections
 
 The existing content pages have been kept with the same layout and information. This ZIP includes `index.html`, `jemdoc.css`, `publications.html`, `awards.html`, `PP.html`, `bio.html`, `courses.html`, `research.html`, `teaching.html` and the other original pages.
+
+## Color
+
+For color-only updates to an already deployed website, replace just `jemdoc.css`. The standalone CSS file is also provided separately in the chat. The HTML theme-color and favicon are updated in the complete ZIP as well.
 
 ## Photograph
 
